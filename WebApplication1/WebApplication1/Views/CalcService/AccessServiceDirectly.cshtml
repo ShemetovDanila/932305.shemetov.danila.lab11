@@ -1,0 +1,24 @@
+﻿@using Backend1.Services
+@inject ICalcService CalcService
+
+@{
+    ViewData["Title"] = "AccessServiceDirectly";
+    var (a, b) = CalcService.GenerateNumbers();
+}
+
+<h1>AccessServiceDirectly</h1>
+
+<p><b>Rand Value First:</b> @a</p>
+<p><b>Rand Value Second:</b> @b</p>
+
+<p><b>Add:</b></p>
+<p>@a + @b = @CalcService.Add(a, b)</p>
+
+<p><b>Sub:</b></p>
+<p>@a - @b = @CalcService.Subtract(a, b)</p>
+
+<p><b>Mult:</b></p>
+<p>@a * @b = @CalcService.Multiply(a, b)</p>
+
+<p><b>Div:</b></p>
+<p>@a / @b = @CalcService.Divide(a, b)</p>

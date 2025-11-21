@@ -1,0 +1,20 @@
+﻿@{
+    ViewData["Title"] = "PassUsingViewData";
+}
+
+<h1>PassUsingViewData</h1>
+
+<p><b>Rand Value First:</b> @ViewData["First"]</p>
+<p><b>Rand Value Second:</b> @ViewData["Second"]</p>
+
+<p><b>Add:</b></p>
+<p>@ViewData["First"] + @ViewData["Second"] = @ViewData["AddResult"]</p>
+
+<p><b>Sub:</b></p>
+<p>@ViewData["First"] - @ViewData["Second"] = @ViewData["SubResult"]</p>
+
+<p><b>Mult:</b></p>
+<p>@ViewData["First"] * @ViewData["Second"] = @ViewData["MultResult"]</p>
+
+<p><b>Div:</b></p>
+<p>@ViewData["First"] / @ViewData["Second"] = @ViewData["DivResult"]</p>

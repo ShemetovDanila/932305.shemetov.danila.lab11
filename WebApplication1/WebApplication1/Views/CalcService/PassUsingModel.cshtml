@@ -1,0 +1,21 @@
+﻿@model Backend1.Models.CalculatorModel
+@{
+    ViewData["Title"] = "PassUsingModel";
+}
+
+<h1>PassUsingModel</h1>
+
+<p><b>Rand Value First:</b> @Model.First</p>
+<p><b>Rand Value Second:</b> @Model.Second</p>
+
+<p><b>Add:</b></p>
+<p>@Model.First + @Model.Second = @Model.AddResult</p>
+
+<p><b>Sub:</b></p>
+<p>@Model.First - @Model.Second = @Model.SubResult</p>
+
+<p><b>Mult:</b></p>
+<p>@Model.First * @Model.Second = @Model.MultResult</p>
+
+<p><b>Div:</b></p>
+<p>@Model.First / @Model.Second = @Model.DivResult</p>
